@@ -7,7 +7,7 @@
 # 💫 About Me:
 * Passionate about Software Development,
 * I'm a Student at BMSCE Bengaluru,
-* I’m currently learning Python Language, Java language, and Full Stack.
+* Python Language, Java language, and Full Stack (MERN Stack).
 * 💻 All of my projects are available on https://github.com/ChandanGowdaKS
 * My Portfolio (((https://chandangowdaksprotfolio.vercel.app/)))
 
